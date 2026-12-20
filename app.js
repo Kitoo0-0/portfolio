@@ -39,7 +39,7 @@ function route(){
  if(i<0){detail.close();return}
  const [name,sub,ids,q,a,b]=stories[i]
  story.innerHTML=`<small>${i===3?'INSTAGRAM':'SHOPIFY'}　/　0${i+1}</small><h2>${name}</h2><h3>${t(q)}</h3><p>${t(a)}</p><p>${t(b)}</p><small>${t('点击图片放大|Click images to enlarge')}</small>`+(i===3?'<h3>December</h3>'+[6,13,20,25].map((n,j)=>`<button class="pill" onclick="post(${j})">12/${n}</button>`).join('')+'<div id="post" class="grid"></div>':'<div class="grid">'+ids.map(shot).join('')+'</div>')+`<footer><a href="#work">← ${t('全部作品|All work')}</a><a href="#${stories[(i+1)%4][0]}">${stories[(i+1)%4][0]} →</a></footer>`
- if(i===3)post(0)
+ if(i===3)post(window.photoIndex||0)
  if(!detail.open)detail.showModal()
  detail.scrollTop=0
 }

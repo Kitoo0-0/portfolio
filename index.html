@@ -1,16 +1,20 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio · Shopify & Social</title>
-<link rel="stylesheet" href="style.css">
-<body id="top"><header><nav><a class="logo" href="#top"><b>✳</b> <span id="brand">folio.</span></a><a href="#work" data-t="作品|Work"></a><a href="#lab">AI Lab</a><a href="#about" data-t="关于我|About"></a><button id="language">EN</button></nav></header>
+<link rel="stylesheet" href="style.css?v=3">
+<body id="top"><header><nav><a class="logo" href="#top"><b>✳︎</b> <span id="brand">folio.</span></a><a href="#work" data-t="作品|Work"></a><a href="#lab">AI Lab</a><a href="#about" data-t="关于我|About"></a><button id="language">EN</button></nav></header>
 <main>
 <section class="hero">
-<img src="37.webp" alt="Designer Portfolio 2026">
-<h1 data-t="独立站运营 · 海外社媒 · AI 视觉创作|Shopify · Social Media · AI Visuals"></h1>
+<div class="type"><h1><i>Creative</i>portfolio</h1>
+<p data-t="独立站运营　·　海外社媒　·　AI 视觉|Shopify　·　Social Media　·　AI Visuals"></p>
 <a class="pill" href="#work" data-t="浏览项目　↓|Explore work　↓"></a>
-<a class="download" download href="work.pdf" data-t="作品集 PDF ↗|Portfolio PDF ↗"></a>
+<a class="download" download href="work.pdf">PDF ↗</a></div>
+<button id="camera" class="prop" aria-label="快门 · Next photo"><img src="camera.png" alt=""><em></em></button>
+<button id="dog" class="prop" aria-label="拖动旋转，点击弹跳 · Drag to rotate, tap to jump"><canvas></canvas></button>
+<a class="prop" id="photo" href="#TeddyTales" aria-label="TeddyTales"><img src="1932.webp" alt="Lina Bear"></a>
 </section>
-<section id="work"><small>01　/　PORTFOLIO</small><h2>Selected <i>Work</i> <sup>(04)</sup></h2>
+<section id="work"><div class="workhead"><h2>Selected <i>Work</i> <sup>(04)</sup></h2>
+<button id="tiles" aria-label="网格 Grid" aria-pressed="true">⊞</button><button id="rows" aria-label="列表 List" aria-pressed="false">☰</button></div>
 <div class="grid" id="cards"></div></section>
 <section id="lab"><small>02　/　ART DIRECTION</small><h2>AI Creative <i>Lab</i></h2>
 <div class="spread">
@@ -32,4 +36,4 @@
 <footer><a download href="work.pdf">Portfolio PDF ↓</a><a href="#top">Back to top ↑</a></footer></section></main>
 <dialog id="detail"><button class="close" aria-label="Close">×</button><div id="story"></div></dialog>
 <dialog id="light"><button class="close" aria-label="Close">×</button><img alt="Project detail"></dialog>
-<script src="profile.js"></script><script src="app.js"></script></body></html>
+<script src="profile.js"></script><script src="app.js?v=3"></script><script src="desk.js"></script><script defer src="three.js"></script><script defer src="model.js"></script></body></html>
