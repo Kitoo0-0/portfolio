@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · Shopify & Social</title>
+<link rel="stylesheet" href="style.css">
+<body id="top"><header><nav><a class="logo" href="#top"><b>✳</b> <span id="brand">folio.</span></a><a href="#work" data-t="作品|Work"></a><a href="#lab">AI Lab</a><a href="#about" data-t="关于我|About"></a><button id="language">EN</button></nav></header>
+<main>
+<section class="hero">
+<img src="37.webp" alt="Designer Portfolio 2026">
+<h1 data-t="独立站运营 · 海外社媒 · AI 视觉创作|Shopify · Social Media · AI Visuals"></h1>
+<a class="pill" href="#work" data-t="浏览项目　↓|Explore work　↓"></a>
+<a class="download" download href="work.pdf" data-t="作品集 PDF ↗|Portfolio PDF ↗"></a>
+</section>
+<section id="work"><small>01　/　PORTFOLIO</small><h2>Selected <i>Work</i> <sup>(04)</sup></h2>
+<div class="grid" id="cards"></div></section>
+<section id="lab"><small>02　/　ART DIRECTION</small><h2>AI Creative <i>Lab</i></h2>
+<div class="spread">
+<div class="board">
+<button onclick="zoom(1084)" class="print"><span><img src="1084.webp" alt="Lyvrae · Figue Noire"></span>01　/　Fig</button>
+<button onclick="zoom(1005)" class="print"><span><img src="1005.webp" alt="Lyvrae · Candlelight"></span>02　/　After dusk</button>
+<div class="palette" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+</div>
+<article><small>LYVRAE　 /　 VISUAL NOTES</small>
+<h3 data-t="把香气变成画面|A scent, in pictures"></h3>
+<p data-t="隔着屏幕闻不到香气，我从无花果的形状和质感入手。日光下，浅色瓷盘衬出蜡烛的切面。入夜后，暖金色的烛火把视线引向烛芯。|To suggest fragrance on a screen, I started with the shape and texture of a fig. In daylight, a pale plate frames the cut surface. After dusk, amber light draws the eye to the wick."></p>
+<p data-t="我用 AI 生成场景图，再用 Photoshop 处理图片。排版时，我把烛光放在首屏右侧，为左侧的产品名和购买入口留出空间。|I generated scenes with AI and edited the images in Photoshop. In the homepage banner, I placed the flame on the right to make room for the product name and shopping link on the left."></p>
+<a href="#Lyvrae" data-t="查看 Lyvrae 完整案例　↗|Explore Lyvrae　↗"></a>
+</article></div></section>
+<section id="about"><small>03　/　PROFILE</small><h2>About <i>Me</i></h2>
+<h3 id="person"></h3><p data-t="我做 Shopify 独立站设计与海外社媒内容策划。我喜欢从顾客的下一个问题出发设计页面。比如买衣服时想知道上身效果，选香薰时想知道它适合什么场景。|I design Shopify stores and plan social content for international audiences. I start with the shopper’s next question. How does this piece fit? What kind of evening would this scent suit?"></p>
+<a id="contact"></a>
+<details><summary data-t="这个网站是怎么做的？|How was this site built?"></summary><p data-t="我与 Codex 协作，把一份 20 页的作品集重新组织成四个可独立分享的案例。Codex 辅助提取图片、编写双语页面和交互代码。网站采用原生 HTML、CSS 和 JavaScript，可直接部署到 GitHub Pages。|I worked with Codex to turn a 20-page portfolio into four shareable case studies. Codex helped extract images, write bilingual copy and implement interactions. The site uses HTML, CSS and JavaScript for GitHub Pages."></p></details>
+<footer><a download href="work.pdf">Portfolio PDF ↓</a><a href="#top">Back to top ↑</a></footer></section></main>
+<dialog id="detail"><button class="close" aria-label="Close">×</button><div id="story"></div></dialog>
+<dialog id="light"><button class="close" aria-label="Close">×</button><img alt="Project detail"></dialog>
+<script src="profile.js"></script><script src="app.js"></script></body></html>
