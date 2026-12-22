@@ -1,0 +1,7 @@
+body{--stock:url(paper27.webp);--sheet:radial-gradient(ellipse at 50% 44%,#fffdf675 12%,transparent 65%,#b07b3914 100%);background-color:#faf4e9;}
+body,header,dialog,#study{background-blend-mode:normal}
+body{background-image:var(--sheet),var(--stock);background-size:100% 100%,576px;}
+header,dialog{background-image:var(--stock);background-size:576px;}
+#about{background-color:transparent}
+body.reading{background-color:#edf1f1;background-image:var(--stock);background-size:576px;}
+#study{background:transparent;box-shadow:none}
