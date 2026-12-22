@@ -200,3 +200,10 @@ h4{margin:16px 0 4px;font-size:17px;color:#385d75}
 #story aside{background:#f2ede5;padding:22px;margin-top:32px;border-radius:10px}
 #story aside p{margin:7px 0 0;max-width:100%}
 @media(max-width:760px){.pair{grid-template-columns:100%;gap:24px}.casepart h3{gap:10px}#story:has(.casepart) h2{font-size:9vw}.choices button{font-size:12px;padding:7px 8px}.viewer{aspect-ratio:1.25}.pair p{font-size:15px}#story:has(.casepart){padding-top:26px}}
+#study .review{margin-top:36px}
+#study .review+.review{border-top:1px solid #385d752f;padding-top:32px}
+#study .review>h4{display:flex;align-items:center;gap:18px;font:normal clamp(24px,3vw,36px) Georgia,serif;margin:0 0 20px}
+#study .review .grid{grid-template-columns:38% minmax(0,1fr);gap:5%;align-items:center}
+#study .review .shot{width:100%;aspect-ratio:auto}
+#study .review img{width:100%;height:auto}
+@media(max-width:760px){#study .review .grid{grid-template-columns:1fr;gap:16px}}

@@ -55,18 +55,16 @@ const briefs=[
 '圣诞烘焙日常。两只小熊协作做饼干，借角色关系邀请读者分享自己的节日习惯。|Two bears bake together. Their friendship opens a conversation about readers’ holiday traditions.',
 '圣诞穿搭指南。用拼贴拆解衣服和配饰，可与许愿图组成轮播，让收藏者从完整造型看到搭配细节。|An outfit collage breaks down clothing and accessories. Pair it with the wish image in a carousel for collectors.',
 '小熊圣诞树。用多个角色堆出圣诞树轮廓，把节日祝福变成一张容易记住和转发的合照。|The bears form a Christmas tree silhouette, turning a holiday greeting into a memorable group photo.']
-let chosen=0
-function audit(n){
- chosen=n
- const [name,handle,stats,...notes]=brands[n]
- document.querySelectorAll('.brands button').forEach((btn,j)=>btn.setAttribute('aria-pressed',j===n))
- $('#audit').innerHTML='<div><small>'+handle+' · '+t(stats)+'</small>'+shot(10+n*2)+'</div><div>'+notes.map((p,j)=>'<h4>'+t(['账号定位与受众假设|Positioning and potential audience','内容样本与叙事方式|How the posts tell a story','我的判断与验证方法|What I would test'][j])+'</h4><p>'+t(p)+'</p>').join('')+'</div>'
- $('#feed').innerHTML=shot(11+n*2)+'<div><small>TEDDYTALES　 /　0'+(n+2)+'</small><h3>'+plans[n+1][1]+'</h3><p>'+t(plans[n+1][2])+'</p></div>'
+function audit(){
+ $('#audit').innerHTML=brands.map(([name,handle,stats,...notes],n)=>{
+ const content='<div><small>'+handle+' · '+t(stats)+'</small>'+shot(10+n*2)+'</div><div>'+notes.map((p,j)=>'<h4>'+t(['账号定位与受众假设|Positioning and potential audience','内容样本与叙事方式|How the posts tell a story','我的判断与验证方法|What I would test'][j])+'</h4><p>'+t(p)+'</p>').join('')+'</div>'
+ return '<article class="review"><h4><small>0'+(n+1)+' / 03</small>'+name+'</h4><div class="grid">'+content+'</div></article>'
+ }).join('')
 }
 function chapters(){
  $('#matrix').innerHTML='<div class="labels">'+['品牌参照|Reference','内容栏目|Series','形式与目的|Format & purpose','验证指标|Metrics'].map(x=>'<span>'+t(x)+'</span>').join('')+'</div>'+plans.map(([name,series,format,kpi])=>'<div><small>'+name+'</small><b>'+series+'</b><span>'+t(format)+'</span><span>'+t(kpi)+'</span></div>').join('')
  $('#samples').innerHTML=posts.map(([name,copy,kpi],i)=>'<article>'+shot(stories[3][2][i])+'<h3>'+name+'</h3><blockquote>“'+copy+'”</blockquote><p>'+t(briefs[i])+'</p><small>'+t(kpi)+'</small></article>').join('')
- audit(chosen)
+ audit()
 }
 const exhibits=[
 [[[1005,'首屏与卖点|Hero & benefits'],[1000,'完整首页|Full homepage']],[[1084,'香型选择|Variants'],[1089,'香调与工艺|Notes & craft'],[1079,'完整详情页|Full page']]],
