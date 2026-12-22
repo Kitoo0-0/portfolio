@@ -22,7 +22,7 @@ function render(){
  document.documentElement.lang=en?'en':'zh-CN'
  $('[id=language]').textContent=en?'中文':'EN'
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t))
- $('#cards').innerHTML=stories.slice(0,3).map(([name,sub,ids],i)=>`<a class="card" href="#${name}"><div class="frame">${ids.slice(0,i===3?2:1).map(id=>`<img alt="${name}" src="${id}.webp">`).join('')}</div><h3>${name}<span>↗</span></h3><div>${t(sub)}</div></a>`).join('')
+ $('#cards').innerHTML=stories.slice(0,3).map(([name,sub,ids],i)=>`<a class="card" href="#${name}"><div class="frame">${ids.slice(0,i===3?2:1).map(id=>`<img alt="${name}" src="${id}.webp">`).join('')}</div><h3>${t(sub).split(' · ')[0]}</h3></a>`).join('')
 
  route()
 }
