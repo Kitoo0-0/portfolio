@@ -7,7 +7,7 @@ const shops=[
 '商品长页 · 从香型到购买|Product page · From scent to checkout',
 '首屏选择|Choosing a variant','左边用主图和缩略图展示产品外观，右边集中放名称、价格、三款香型与购买按钮。切换香型时，顾客能同时看到商品外观和价格。|A large image and thumbnails sit beside the name, price, three scent options and purchase controls. The choice stays close to both the product image and price.',
 '把气味讲具体|Describing scent','向下先看点燃效果，再读香调和材质说明。制作细节与生活场景交替出现，分别回答“它闻起来像什么”和“什么时候适合点它”。|A lit close-up leads into notes and ingredients. Craft details alternate with lifestyle scenes to answer two questions — what does it smell like, and when would I light it?',
-'长页中的购买入口|Keeping purchase controls accessible','页面底部的固定加购栏保留已选商品和操作入口，顾客读完评论与 FAQ 后无需重新寻找首屏按钮。截图中的评价与数字未经核验。|A sticky cart bar keeps the selection and action visible through reviews and FAQs. Review claims and figures in the screenshots are unverified.',
+'长页中的购买入口|Keeping purchase controls accessible','页面底部的固定加购栏保留已选商品和操作入口，顾客读完评论与 FAQ 后无需重新寻找首屏按钮。|A sticky cart bar keeps the selection and action visible through reviews and FAQs.',
 ],
 [
 '节日首页 · 从赠礼到选款|Holiday homepage · From offer to outfit',
@@ -32,16 +32,13 @@ const shops=[
 const brands=[
 ['Maileg','@mailegworld','34.1 万粉丝 · 关注 67|341K followers · 67 following',
 '简介把 Stories、Play 和 Interiors 放在一起。精选动态用 Soft Friends、Interior、Rabbits 和 LouiMax 区分主题与角色。低饱和布景和微缩家具可能吸引家庭与重视生活美学的收藏者。|The bio combines Stories, Play and Interiors. Highlights include Soft Friends, Interior, Rabbits and LouiMax. Muted miniature interiors may appeal to families and design-conscious collectors.',
-'派对、故事封面与家居照片沿用相近的色调和道具。家具与布艺交代角色在做什么，LouiMax 的故事还延伸到官网同名主题书籍。|Party scenes, book covers and interiors share a palette. Furniture and fabrics tell part of the story. LouiMax also appears in a related book on the brand site.',
-'固定场景能否让人愿意再看一次？用同一套布景拍 Lina 的三幕日常，与单品展示对照，比较收藏率和观看时长。|Will viewers return to a familiar set? Film three scenes from Lina’s day and compare saves and watch time against product-only posts.'],
+'派对、故事封面与家居照片沿用相近的色调和道具。家具与布艺交代角色在做什么，LouiMax 的故事还延伸到官网同名主题书籍。|Party scenes, book covers and interiors share a palette. Furniture and fabrics tell part of the story. LouiMax also appears in a related book on the brand site.'],
 ['Jellycat','@jellycat','356.7 万粉丝 · 关注 1,675|3.567M followers · 1,675 following',
 '简介用 #Sharingjoy 强调快乐与分享，精选动态围绕 Brunch、Diner、Pâtisserie 和 Jellyfest 等体验展开。高饱和背景和拟人化动作可能吸引送礼人群与年轻成年收藏者。|#Sharingjoy frames the account around shared joy. Highlights group Brunch, Diner, Pâtisserie and Jellyfest experiences. Vivid sets and expressive characters may attract gift buyers and young adult collectors.',
-'三张 Reels 封面分别用纯色背景、动作预告和生日场景突出单一主角。玩偶有了表演动作，开箱或庆生也给观众一个转发给朋友的理由。|Three Reels covers use bold backgrounds, an anticipated action and a birthday setting. A single character anchors each frame, while a celebration gives viewers a reason to share.',
-'在时长相同的 Reels 中对比普通展示与开箱、换装、礼赠情境，跟踪观看表现、分享率和主页访问。|Compare equal-length Reels featuring a simple display versus an unboxing, outfit change or gift ritual. Track viewing, share rate and profile visits.'],
+'三张 Reels 封面分别用纯色背景、动作预告和生日场景突出单一主角。玩偶有了表演动作，开箱或庆生也给观众一个转发给朋友的理由。|Three Reels covers use bold backgrounds, an anticipated action and a birthday setting. A single character anchors each frame, while a celebration gives viewers a reason to share.'],
 ['Sylvanian Families','@sylvanianfamilies_uk','21.4 万粉丝 · 关注 4,689|214K followers · 4,689 following',
 '简介以 Sylvanian Village、家庭、自然和爱邀请用户进入角色世界。精选动态收录 Comic Con、Miniso、电影及节庆活动，微缩家庭生活可能同时吸引家庭用户和成年收藏者。|The bio introduces Sylvanian Village through family, nature and love. Highlights cover Comic Con, Miniso, films and holidays. Miniature family life may reach families and adult collectors alike.',
-'圣诞布景、12 月角色生日表与家庭日常把日历事件变成固定栏目。官方 40 周年摄影比赛还通过主题和专属标签邀请用户上传照片与视频。|Christmas scenes, December birthdays and family life turn calendar events into recurring posts. The 40th anniversary photo contest invited tagged photo and video entries.',
-'为 Lina 设计月度主题征集，获得授权后转发。记录有效投稿、互动账户及评论中的需求，观察降低参与门槛能否增加投稿。|Invite monthly contributions and repost with permission. Track valid entries, engaged accounts and requests in comments to test whether a simpler brief increases submissions.']]
+'圣诞布景、12 月角色生日表与家庭日常把日历事件变成固定栏目。官方 40 周年摄影比赛还通过主题和专属标签邀请用户上传照片与视频。|Christmas scenes, December birthdays and family life turn calendar events into recurring posts. The 40th anniversary photo contest invited tagged photo and video entries.']]
 const plans=[
 ['Monchhichi','Lina’s Outfit Diary','Reels / 轮播 · 日常穿搭塑造角色性格|Reels / Carousel · Everyday looks build character','分享率、收藏率|Share and save rates'],
 ['Maileg','A Day with Lina','Feed / Reels · 统一场景中的连续生活故事|Feed / Reels · Episodic stories in a recurring set','收藏率、观看时长|Save rate and watch time'],
@@ -54,7 +51,7 @@ const briefs=[
 '小熊圣诞树。用多个角色堆出圣诞树轮廓，把节日祝福变成一张容易记住和转发的合照。|The bears form a Christmas tree silhouette, turning a holiday greeting into a memorable group photo.']
 function audit(){
  $('#audit').innerHTML=brands.map(([name,handle,stats,...notes],n)=>{
- const content='<div><small>'+handle+' · '+t(stats)+'</small>'+shot(10+n*2)+'</div><div>'+notes.map((p,j)=>'<h4>'+t(['账号定位与受众假设|Positioning and potential audience','内容样本与叙事方式|How the posts tell a story','我的判断与验证方法|What I would test'][j])+'</h4><p>'+t(p)+'</p>').join('')+'</div>'
+ const content='<div><small>'+handle+' · '+t(stats)+'</small>'+shot(10+n*2)+'</div><div>'+notes.map((p,j)=>'<h4>'+t(['账号定位与受众假设|Positioning and potential audience','内容样本与叙事方式|How the posts tell a story'][j])+'</h4><p>'+t(p)+'</p>').join('')+'</div>'
  return '<article class="review"><h4><small>0'+(n+1)+' / 03</small>'+name+'</h4><div class="grid">'+content+'</div></article>'
  }).join('')
 }
