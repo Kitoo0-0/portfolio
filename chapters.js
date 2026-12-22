@@ -1,13 +1,37 @@
 const shops=[
 [
-['品牌首页|Brand homepage','酒红、暖金和米白贯穿首屏与商品系列。烛光先呈现使用氛围，天然材质和手工工艺解释产品特点，最后用居家场景和邮件订阅延续品牌故事。|Burgundy, gold and ivory tie the hero to the collections. Candlelight sets the mood, material and craft sections explain the product, and home scenes lead into email signup.',1005,1000],
-['长页购买路径|Shopping on a long page','把商品图、价格、香型选择和支付按钮放在首屏。往下用香调、制作过程与场景解释气味，固定加购栏让顾客读到一半也能购买。评论区和 FAQ 集中回答顾虑。截图中的评价和数字未经核验。|The first screen groups imagery, price, scent choices and payment. Notes, production and lifestyle scenes explain the fragrance. A sticky cart stays available through reviews and FAQs. Ratings and figures are unverified.',1084,1089,1079]],
+'我把无花果蜡烛点燃前后的状态放在不同位置。首页用烛光传达氛围，详情页用实物切面、香调和选项帮助顾客判断哪一款适合自己。|I showed the fig candle both lit and unlit. The homepage sets the mood with candlelight. On the product page, close-ups, scent notes and variants help shoppers choose.',
+'品牌首页 · 从烛光到制作故事|Homepage · From candlelight to craft',
+'品牌视觉|Visual identity','首屏用暖金色烛火照亮无花果的切面，左侧留给产品名和选购按钮。酒红色贯穿页面分区，米白色留给标题和说明，让叙事与商品信息交替出现。|Golden light reveals the cut fig on the right, leaving room for the name and action on the left. Burgundy panels alternate with ivory headings to separate story and product information.',
+'三个卖点，三种画面|Three benefits in pictures','在主视觉下方，用三个圆形细节图分别说明天然材质、手工制作和放松氛围。先展示看得见的材料与工艺，再引向点燃后的使用感受。|Three circular details introduce natural materials, handcraft and a calming ambience. Tangible features come before the more subjective experience of lighting the candle.',
+'内容顺序|Story sequence','系列场景之后放单品卡，再用手持蜡烛、制作过程和床边阅读的画面延续故事。访客可以直接挑选产品，也可以继续了解品牌，最后从页尾订阅。|Collection scenes lead to a product card, followed by hand-held details, making-of imagery and a bedside reading scene. Shoppers can choose an item early or continue to the newsletter.',
+'商品长页 · 从香型到购买|Product page · From scent to checkout',
+'首屏选择|Choosing a variant','左边用主图和缩略图展示产品外观，右边集中放名称、价格、三款香型与购买按钮。切换香型时，顾客能同时看到商品外观和价格。|A large image and thumbnails sit beside the name, price, three scent options and purchase controls. The choice stays close to both the product image and price.',
+'把气味讲具体|Describing scent','向下先看点燃效果，再读香调和材质说明。制作细节与生活场景交替出现，分别回答“它闻起来像什么”和“什么时候适合点它”。|A lit close-up leads into notes and ingredients. Craft details alternate with lifestyle scenes to answer two questions — what does it smell like, and when would I light it?',
+'长页中的购买入口|Keeping purchase controls accessible','页面底部的固定加购栏保留已选商品和操作入口，顾客读完评论与 FAQ 后无需重新寻找首屏按钮。截图中的评价与数字未经核验。|A sticky cart bar keeps the selection and action visible through reviews and FAQs. Review claims and figures in the screenshots are unverified.',
+'比较首屏与固定栏的加购点击，按阅读深度拆分，判断长页后半段是否仍有购买需求。|Compare clicks on the initial and sticky cart controls by scroll depth to see where shoppers are ready to act.'],
 [
-['从赠礼活动到节日穿搭|From a gift offer to a holiday look','首屏用赠礼活动引导浏览。明确购物目标的人可以直达品类，想找灵感的人可以从系列、节日穿搭和配饰搭配进入商品页。用户穿搭、服务说明和邮件订阅放在后段，承接信任与留存。|The gift offer leads to category shortcuts, curated collections, holiday outfits and accessory pairings. Customer looks and service information support trust, with email signup for return visits.',751,756,746],
-['服装和配饰的决策差异|Two different buying decisions','主图、价格、规格和购买按钮集中展示。服装补充尺码、模特信息和护理说明，配饰突出佩戴效果。页尾的 You may also like 提供搭配建议和继续浏览的入口。|Images, price, variants and purchase controls stay together. Apparel adds sizing, model details and care. Accessories show how each piece looks when worn. You may also like offers a next step.',846,841]],
+'首页给出两种找货方式。知道要买什么的顾客可以按品类进入，准备参加派对的顾客则可以先看完整造型，再挑衣服与配饰。|The homepage offers two starting points. Shoppers with a specific item in mind can choose a category. Party shoppers can start with a complete look and pick out individual pieces.',
+'节日首页 · 从赠礼到选款|Holiday homepage · From offer to outfit',
+'营销入口|Campaign entry','把 Free Gift 赠礼横幅放在首屏，紧接着排列上装、下装、外套等品类入口。读完活动信息后，访客可以直接选择下一步想看的商品。|A Free Gift banner leads into shortcuts for tops, bottoms and outerwear. Shoppers can move straight from the offer to a category.',
+'商品发现|Product discovery','Holiday Party 用红色礼服与聚会场景交代穿搭场合。下方用多组服装造型和配饰特写延续搭配思路，系列页再用统一网格展示不同款式和价格。|Holiday Party introduces the occasion with red dresses. Styled looks and accessory close-ups carry the idea into a collection grid where shoppers compare cuts and prices.',
+'信任与留存|Trust and retention','在品牌造型之后展示用户穿搭，让顾客看到不同的人如何搭配同类商品。页面末尾集中呈现服务信息和邮件订阅，方便查询购物保障或接收后续活动。|Customer looks follow campaign imagery to show other ways to wear similar pieces. Service information and newsletter signup close the page.',
+'商品详情 · 衣服看合身，配饰看比例|Product pages · Fit and scale',
+'信息层级|Information hierarchy','主图旁集中展示商品名、价格、规格和购买按钮。服饰页保留完整造型图，配饰页将手腕佩戴照放大，先让顾客看清商品与身体的比例。|Name, price, options and purchase controls sit beside the main image. Full looks show apparel fit, while a wrist close-up establishes the scale of a cuff.',
+'两类商品的决策依据|Different questions by category','服装需要判断长度和版型，因此补充尺码、模特资料和护理说明。手镯则通过佩戴角度展示宽度与轮廓，帮助顾客判断是否适合日常搭配。|Sizing, model references and care notes help assess a dress. A worn view of the cuff reveals its width and silhouette for everyday styling.',
+'关联推荐|Related items','在 You may also like 中并列配饰与服装，让看完手镯的顾客继续浏览同类款式，或回到服装搭配。|You may also like pairs accessories with apparel, offering shoppers a choice between similar cuffs and complementary clothing.',
+'分别记录品类入口和节日造型入口带来的商品页访问，再比较两组访客的加购率。|Compare product visits and subsequent add-to-cart rates for category shortcuts versus holiday looks.'],
 [
-['多品类的统一陈列|A shared visual system','用自然材质、暖棕和低饱和绿统一餐具、灯具与家纺的视觉。按生活场景组织商品，让访客从一张布置好的餐桌或一盏点亮的灯进入相应品类。|Natural materials, warm brown and muted green bring tableware, lighting and textiles together. A set table or a lit lamp introduces each category in context.',924],
-['从场景到加购|From scene to cart','场景横幅引向系列。每张商品卡片在相同位置展示名称、价格和加购按钮，方便跨品类比较。邮件订阅为暂时没有下单的访客保留后续联系渠道。|Scene banners lead to collections. Product cards keep names, prices and cart buttons in consistent positions across categories. Email signup offers a way to reconnect with visitors who leave without buying.',919]]]
+'我把首页当作一段从餐桌到卧室的逛店路线。先让顾客看见商品放进家里的样子，再把对应单品放在场景附近，方便逐件比较。|I arranged the homepage as a walk from the dining table to the bedroom. Each scene leads directly to nearby products so shoppers can compare the pieces they just saw.',
+'首页结构 · 用场景组织品类|Homepage · Organizing by scene',
+'统一视觉语言|A shared palette','首屏用自然光、木质器皿和浅色陶瓷建立暖棕基调，低饱和绿用于导航和订阅区域。家居品类变化时，背景和材质仍然连贯。|Natural light, wood and pale ceramics establish warm browns. Muted green anchors navigation and signup so the palette stays consistent across categories.',
+'从餐桌进入餐具系列|From table to tableware','餐桌主图先呈现杯、盘和碗组合使用时的比例，紧接着是 Dining 商品行。顾客可以从整体搭配中找到感兴趣的单品，再看单独的形状和价格。|The hero shows cups, plates and bowls in proportion. A Dining row immediately below isolates each shape and price for comparison.',
+'用灯光切换场景|A change of light','用点亮的床头灯和暖色文案区分隔餐具与灯具。与白天的餐桌相比，夜间场景突出的是亮灯后的氛围，也提示访客进入了下一个品类。|A glowing bedside lamp and warm copy panel separate tableware from lighting. The shift from daylight to evening introduces the next category through the effect of the light.',
+'商品陈列 · 从浏览到加购|Merchandising · From browsing to cart',
+'重复使用商品卡片结构|Consistent product cards','餐具、灯具和家纺都按四列展示。每张卡片把商品图、名称、价格和加购入口按相同顺序排列，跨品类浏览时不必重新寻找按钮。|Dining, lighting and textiles use four-column rows. Each card keeps image, name, price and cart action in the same order.',
+'兼顾灵感与明确需求|Two ways to browse','场景横幅展示如何使用商品，灯具和家纺的单品图则便于比较形状、纹理和配色。访客可以沿着场景继续看，也可以在商品行里直接加购。|Banners show a product in use. Lighting and textile cards isolate shape, texture and color so visitors can keep exploring or add an item directly.',
+'给暂时不购买的人留入口|An invitation to return','家纺陈列后用绿色 Get first access 订阅区收尾，再进入页脚。把订阅放在完整浏览之后，让访客看过品类与风格再决定是否接收新品信息。|A green Get first access signup follows the textiles row just before the footer. Visitors see the assortment and visual style before deciding whether to subscribe.',
+'按品类比较场景横幅点击、商品卡加购和页尾订阅，区分顾客对场景的兴趣与选购意愿。|Compare banner clicks and card additions by category, then review footer signups separately to distinguish browsing interest from shopping intent.']]
 const brands=[
 ['Maileg','@mailegworld','34.1 万粉丝 · 关注 67|341K followers · 67 following',
 '简介把 Stories、Play 和 Interiors 放在一起。精选动态用 Soft Friends、Interior、Rabbits 和 LouiMax 区分主题与角色。低饱和布景和微缩家具可能吸引家庭与重视生活美学的收藏者。|The bio combines Stories, Play and Interiors. Highlights include Soft Friends, Interior, Rabbits and LouiMax. Muted miniature interiors may appeal to families and design-conscious collectors.',
@@ -44,6 +68,25 @@ function chapters(){
  $('#samples').innerHTML=posts.map(([name,copy,kpi],i)=>'<article>'+shot(stories[3][2][i])+'<h3>'+name+'</h3><blockquote>“'+copy+'”</blockquote><p>'+t(briefs[i])+'</p><small>'+t(kpi)+'</small></article>').join('')
  audit(chosen)
 }
+const exhibits=[
+[[[1005,'首屏与卖点|Hero & benefits'],[1000,'完整首页|Full homepage'],[3008,'原稿 P.08|Deck p.08']],[[1084,'香型选择|Variants'],[1089,'香调与工艺|Notes & craft'],[1079,'完整详情页|Full page'],[3009,'原稿 P.09|Deck p.09']]],
+[[[751,'节日首屏|Campaign'],[756,'系列页|Collection'],[746,'完整首页|Full homepage'],[3005,'原稿 P.05|Deck p.05']],[[846,'配饰详情|Accessories'],[841,'服装详情|Apparel'],[3006,'原稿 P.06|Deck p.06']]],
+[[[924,'餐桌与灯光|Scenes'],[919,'完整首页|Full homepage'],[3007,'原稿 P.07|Deck p.07']],[[919,'商品与订阅|Cards & signup'],[924,'商品卡细节|Card details'],[3007,'原稿 P.07|Deck p.07']]]]
+function showExhibit(i,j,k){
+ const area=document.getElementById('ex'+j)
+ const [id,label]=exhibits[i][j][k]
+ area.querySelectorAll('.choices button').forEach((b,n)=>b.setAttribute('aria-pressed',k===n))
+ const viewer=area.querySelector('.viewer')
+ viewer.innerHTML='<img alt="'+t(label)+'" src="'+id+'.webp">'
+ viewer.classList.toggle('lower',i===2&&j===1&&k===0)
+ viewer.onclick=()=>zoom(id)
+ area.querySelector('.enlarge').onclick=()=>zoom(id)
+}
 function storeNotes(i){
- return shops[i].map(([title,copy,...ids],j)=>'<div class="module"><h3>0'+(j+1)+'　'+t(title)+'</h3><p>'+t(copy)+'</p><div class="gallery">'+ids.map(shot).join('')+'</div></div>').join('')
+ const data=shops[i]
+ return '<p class="lead">'+t(data[0])+'</p><div class="role">'+t('独立完成　/　页面规划、图文设计、AI 生图与 Photoshop 后期|My role　/　Page planning, layout, AI imagery and Photoshop editing')+'</div>'+
+ [0,1].map(j=>{
+ const n=1+7*j
+ return '<div class="casepart"><h3><em>0'+(j+1)+'</em>'+t(data[n])+'</h3><div class="pair"><div id="ex'+j+'"><div class="choices">'+exhibits[i][j].map((v,k)=>'<button onclick="showExhibit('+[i,j,k].join(',')+')">'+t(v[1])+'</button>').join('')+'</div><button class="viewer"></button><button class="enlarge">'+t('放大查看完整图片　↗|View full image　↗')+'</button></div><div>'+[0,1,2].map(m=>'<h4>'+t(data[n+1+2*m])+'</h4><p>'+t(data[n+2+2*m])+'</p>').join('')+'</div></div></div>'
+ }).join('')+'<aside><small>'+t('后续如何验证 · 复盘计划|WHAT I WOULD TEST')+'</small><p>'+t(data[15])+'</p></aside>'
 }

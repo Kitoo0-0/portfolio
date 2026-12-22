@@ -26,7 +26,7 @@ function render(){
 
  route()
 }
-function zoom(id){light.querySelector('img').src=id+'.webp';light.showModal();light.scrollTop=0}
+function zoom(id){light.querySelector('img').src=id+'.webp';light.showModal();light.scrollTop=0;light.scrollLeft=0}
 function shot(id){return `<button class="shot" onclick="zoom(${id})"><img alt="${t('放大查看|Zoom in')} ${id}" src="${id}.webp"></button>`}
 function post(i){
  const [title,body,kpi]=posts[i]
@@ -44,8 +44,9 @@ function route(){
  if(light.open)light.close()
  if(i<0){detail.close();document.getElementById(location.hash.slice(1)||"top")?.scrollIntoView({behavior:"instant"});return}
  const [name,sub,ids,q,a,b]=stories[i]
- story.innerHTML=`<small>${i===3?'INSTAGRAM':'SHOPIFY'}　/　0${i+1}</small><h2>${name}</h2><h3>${t(q)}</h3>${i===3?'<p>'+t(a)+'</p><p>'+t(b)+'</p><a href="#study">'+t('查看完整研究 ↓|Read the study ↓')+'</a>':''}<small>${t('点击图片放大|Click images to enlarge')}</small>`+(i===3?'<h3>December</h3>'+[6,13,20,25].map((n,j)=>`<button class="pill" onclick="post(${j})">12/${n}</button>`).join('')+'<div id="post" class="grid"></div>':storeNotes(i))+`<footer><a href="#work">← ${t('全部作品|All work')}</a><a href="#${stories[(i+1)%4][0]}">${stories[(i+1)%4][0]} →</a></footer>`
+ story.innerHTML=`<small>${i===3?'INSTAGRAM':'SHOPIFY'}　/　0${i+1}</small><h2>${name}</h2><h3>${t(q)}</h3>${i===3?'<p>'+t(a)+'</p><p>'+t(b)+'</p><a href="#study">'+t('查看完整研究 ↓|Read the study ↓')+'</a>':''}${i===3?'':'<small>'+t(sub)+'</small>'}`+(i===3?'<h3>December</h3>'+[6,13,20,25].map((n,j)=>`<button class="pill" onclick="post(${j})">12/${n}</button>`).join('')+'<div id="post" class="grid"></div>':storeNotes(i))+`<footer><a href="#work">← ${t('全部作品|All work')}</a><a href="#${stories[(i+1)%4][0]}">${stories[(i+1)%4][0]} →</a></footer>`
  if(i===3)post(window.photoIndex||0)
+ else [0,1].forEach(j=>showExhibit(i,j,0))
  if(!detail.open)detail.showModal()
  detail.scrollTop=0
 }
