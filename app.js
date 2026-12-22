@@ -58,6 +58,13 @@ for(const d of [light,detail]){
 light.querySelector('img').onclick=e=>e.target.classList.toggle('big')
 light.onclose=()=>light.querySelector('img').classList.remove('big')
 $('#language').onclick=()=>{en=!en;history.replaceState(null,'',location.pathname+(en?'?lang=en':'')+location.hash);render()}
-if(profile.name)$('#brand').textContent=$('#person').textContent=profile.name
+if(profile.name)$('#person').textContent=profile.name
+if(profile.school)$('#school').textContent=profile.school
+if(profile.photo){
+ const portrait=$('#portrait')
+ portrait.onerror=()=>{portrait.onerror=null;portrait.src='camera.png';portrait.className=''}
+ portrait.className='custom'
+ portrait.src=profile.photo
+}
 if(profile.email){$('#contact').textContent=profile.email;$('#contact').href='mailto:'+profile.email}
 render()

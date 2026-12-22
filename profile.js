@@ -1,1 +1,7 @@
-const profile = { name: "", email: "" };
+// 在英文双引号之间填写公开信息。留空的项目自动隐藏。
+const profile = {
+  name: "",    // 姓名或昵称
+  school: "",  // 毕业院校
+  email: "",   // 联系邮箱
+  photo: ""    // 可选，上传到仓库根目录后填写文件名，例如 me.jpg
+};

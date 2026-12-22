@@ -6,7 +6,7 @@
 在 profile.js 中填写公开昵称和邮箱，空字符串会自动隐藏对应信息。例如
 
 ```js
-const profile = { name: "Mia", email: "hello@example.com" };
+const profile = { name: "Mia", school: "Example University", email: "hello@example.com" };
 ```
 
 保存并提交到 main 即可更新。网站和公开仓库的内容任何人都可以查看。请勿上传 API 密钥。若希望匿名，请同时检查 GitHub 用户名、提交作者和仓库名。
