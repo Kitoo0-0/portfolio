@@ -188,10 +188,14 @@ h4{margin:16px 0 4px;font-size:17px;color:#385d75}
 .choices{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .choices button{padding:7px 11px;font-size:13px;border-radius:25px;background:#f1e8db}
 .choices [aria-pressed=true]{background:#452820;color:white}
-.viewer{display:block;width:100%;aspect-ratio:1.08;background:#efe8df;border-radius:9px;overflow:hidden;cursor:zoom-in}
-.viewer img{height:100%;object-fit:cover;object-position:top}
-.viewer.lower img{object-position:50% 78%}
-.viewer img[src^="30"],.viewer img[src="756.webp"]{object-fit:contain;object-position:center}
+.viewer{width:100%;min-height:0;aspect-ratio:1.08;overflow-y:auto;overflow-x:hidden;background:#efe8df;border-radius:9px;scrollbar-color:#957565 #efe5d9;touch-action:pan-y pinch-zoom}
+.viewer::-webkit-scrollbar{width:12px}
+.viewer::-webkit-scrollbar-track{background:#efe5d9}
+.viewer::-webkit-scrollbar-thumb{background:#957565;border:2px solid #efe5d9;border-radius:10px}
+.picture{display:block;width:100%;cursor:zoom-in}
+.viewer img{width:100%;height:auto}
+.scrolltip{float:right;margin-top:12px;font-size:12px;color:#75523d}
+.pair>div{min-width:0}
 .enlarge{font-size:13px;margin:12px 0 4px;border-bottom:1px solid}
 #story aside{background:#f2ede5;padding:22px;margin-top:32px;border-radius:10px}
 #story aside p{margin:7px 0 0;max-width:100%}

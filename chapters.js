@@ -69,17 +69,29 @@ function chapters(){
  audit(chosen)
 }
 const exhibits=[
-[[[1005,'首屏与卖点|Hero & benefits'],[1000,'完整首页|Full homepage'],[3008,'原稿 P.08|Deck p.08']],[[1084,'香型选择|Variants'],[1089,'香调与工艺|Notes & craft'],[1079,'完整详情页|Full page'],[3009,'原稿 P.09|Deck p.09']]],
-[[[751,'节日首屏|Campaign'],[756,'系列页|Collection'],[746,'完整首页|Full homepage'],[3005,'原稿 P.05|Deck p.05']],[[846,'配饰详情|Accessories'],[841,'服装详情|Apparel'],[3006,'原稿 P.06|Deck p.06']]],
-[[[924,'餐桌与灯光|Scenes'],[919,'完整首页|Full homepage'],[3007,'原稿 P.07|Deck p.07']],[[919,'商品与订阅|Cards & signup'],[924,'商品卡细节|Card details'],[3007,'原稿 P.07|Deck p.07']]]]
+[[[1005,'首屏与卖点|Hero & benefits'],[1000,'完整首页|Full homepage']],[[1084,'香型选择|Variants'],[1089,'香调与工艺|Notes & craft'],[1079,'完整详情页|Full page']]],
+[[[751,'节日首屏|Campaign'],[756,'系列页|Collection'],[746,'完整首页|Full homepage']],[[846,'配饰详情|Accessories'],[841,'服装详情|Apparel']]],
+[[[924,'餐桌与灯光|Scenes'],[919,'完整首页|Full homepage']],[[919,'商品与订阅|Cards & signup'],[924,'商品卡细节|Card details']]]]
 function showExhibit(i,j,k){
  const area=document.getElementById('ex'+j)
  const [id,label]=exhibits[i][j][k]
  area.querySelectorAll('.choices button').forEach((b,n)=>b.setAttribute('aria-pressed',k===n))
  const viewer=area.querySelector('.viewer')
- viewer.innerHTML='<img alt="'+t(label)+'" src="'+id+'.webp">'
- viewer.classList.toggle('lower',i===2&&j===1&&k===0)
- viewer.onclick=()=>zoom(id)
+ viewer.setAttribute('aria-label',t(label))
+ viewer.innerHTML='<button class="picture"><img alt="'+t(label)+'" src="'+id+'.webp"></button>'
+ const pic=viewer.querySelector('img')
+ const hint=area.querySelector('.scrolltip')
+ hint.textContent=''
+ viewer.scrollTop=0
+ function ready(){
+  if(!pic.isConnected)return
+  const overflow=viewer.scrollHeight-viewer.clientHeight
+  if(overflow>1)hint.textContent=t('↕ 框内滚动浏览|↕ Scroll inside')
+  if(i===2&&j===1&&k===0)viewer.scrollTop=overflow*.78
+ }
+ pic.onload=()=>requestAnimationFrame(ready)
+ if(pic.complete)requestAnimationFrame(ready)
+ viewer.querySelector('button').onclick=()=>zoom(id)
  area.querySelector('.enlarge').onclick=()=>zoom(id)
 }
 function storeNotes(i){
@@ -87,6 +99,6 @@ function storeNotes(i){
  return '<p class="lead">'+t(data[0])+'</p><div class="role">'+t('独立完成　/　页面规划、图文设计、AI 生图与 Photoshop 后期|My role　/　Page planning, layout, AI imagery and Photoshop editing')+'</div>'+
  [0,1].map(j=>{
  const n=1+7*j
- return '<div class="casepart"><h3><em>0'+(j+1)+'</em>'+t(data[n])+'</h3><div class="pair"><div id="ex'+j+'"><div class="choices">'+exhibits[i][j].map((v,k)=>'<button onclick="showExhibit('+[i,j,k].join(',')+')">'+t(v[1])+'</button>').join('')+'</div><button class="viewer"></button><button class="enlarge">'+t('放大查看完整图片　↗|View full image　↗')+'</button></div><div>'+[0,1,2].map(m=>'<h4>'+t(data[n+1+2*m])+'</h4><p>'+t(data[n+2+2*m])+'</p>').join('')+'</div></div></div>'
+ return '<div class="casepart"><h3><em>0'+(j+1)+'</em>'+t(data[n])+'</h3><div class="pair"><div id="ex'+j+'"><div class="choices">'+exhibits[i][j].map((v,k)=>'<button onclick="showExhibit('+[i,j,k].join(',')+')">'+t(v[1])+'</button>').join('')+'</div><div class="viewer" tabindex="0" role="region"></div><span class="scrolltip"></span><button class="enlarge">'+t('放大查看完整图片　↗|View full image　↗')+'</button></div><div>'+[0,1,2].map(m=>'<h4>'+t(data[n+1+2*m])+'</h4><p>'+t(data[n+2+2*m])+'</p>').join('')+'</div></div></div>'
  }).join('')+'<aside><small>'+t('后续如何验证 · 复盘计划|WHAT I WOULD TEST')+'</small><p>'+t(data[15])+'</p></aside>'
 }
