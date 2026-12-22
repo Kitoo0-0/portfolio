@@ -2,8 +2,8 @@ const still=matchMedia('(prefers-reduced-motion: reduce)')
 let picture=0
 $('#camera').onclick=()=>{
  const img=$('#photo img')
- img.src=stories[3][2][++picture%4]+'.webp'
- window.photoIndex=picture%4
+ img.src='icon'+(++picture%4)+'.svg'
+
  if(still.matches)return
  $('#camera em').animate([{opacity:0},{opacity:1},{opacity:0}],300)
  img.animate([{opacity:.1,transform:'scale(.95)'},{opacity:1,transform:'none'}],600)

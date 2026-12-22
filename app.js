@@ -24,7 +24,6 @@ function render(){
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t))
  $('#cards').innerHTML=stories.slice(0,3).map(([name,sub,ids],i)=>`<a class="card" href="#${name}"><div class="frame">${ids.slice(0,i===3?2:1).map(id=>`<img alt="${name}" src="${id}.webp">`).join('')}</div><h3>${name}<span>↗</span></h3><div>${t(sub)}</div></a>`).join('')
 
- chapters()
  route()
 }
 function zoom(id){light.querySelector('img').src=id+'.webp';light.showModal();light.scrollTop=0}
@@ -35,17 +34,23 @@ function post(i){
  document.querySelectorAll('#story .pill').forEach((b,j)=>b.style.background=i===j?'#a14330':'')
 }
 function route(){
+ const inside=['#study','#research','#strategy','#creative'].includes(location.hash)
+ if(location.hash!=='#TeddyTales'){
+  document.body.classList.toggle('reading',inside)
+  $('#study').hidden=!inside
+  if(inside)chapters()
+ }
  const i=stories.findIndex(a=>'#'+a[0]===location.hash)
  if(light.open)light.close()
- if(i<0){detail.close();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();return}
+ if(i<0){detail.close();document.getElementById(location.hash.slice(1)||"top")?.scrollIntoView({behavior:"instant"});return}
  const [name,sub,ids,q,a,b]=stories[i]
- story.innerHTML=`<small>${i===3?'INSTAGRAM':'SHOPIFY'}　/　0${i+1}</small><h2>${name}</h2><h3>${t(q)}</h3>${i===3?'<p>'+t(a)+'</p><p>'+t(b)+'</p><a href="#social">'+t('查看完整研究 ↓|Read the study ↓')+'</a>':''}<small>${t('点击图片放大|Click images to enlarge')}</small>`+(i===3?'<h3>December</h3>'+[6,13,20,25].map((n,j)=>`<button class="pill" onclick="post(${j})">12/${n}</button>`).join('')+'<div id="post" class="grid"></div>':storeNotes(i))+`<footer><a href="#work">← ${t('全部作品|All work')}</a><a href="#${stories[(i+1)%4][0]}">${stories[(i+1)%4][0]} →</a></footer>`
+ story.innerHTML=`<small>${i===3?'INSTAGRAM':'SHOPIFY'}　/　0${i+1}</small><h2>${name}</h2><h3>${t(q)}</h3>${i===3?'<p>'+t(a)+'</p><p>'+t(b)+'</p><a href="#study">'+t('查看完整研究 ↓|Read the study ↓')+'</a>':''}<small>${t('点击图片放大|Click images to enlarge')}</small>`+(i===3?'<h3>December</h3>'+[6,13,20,25].map((n,j)=>`<button class="pill" onclick="post(${j})">12/${n}</button>`).join('')+'<div id="post" class="grid"></div>':storeNotes(i))+`<footer><a href="#work">← ${t('全部作品|All work')}</a><a href="#${stories[(i+1)%4][0]}">${stories[(i+1)%4][0]} →</a></footer>`
  if(i===3)post(window.photoIndex||0)
  if(!detail.open)detail.showModal()
  detail.scrollTop=0
 }
 window.onhashchange=route
-detail.onclose=()=>{if(stories.some(a=>'#'+a[0]===location.hash))history.replaceState(null,'',location.hash==='#TeddyTales'?'#social':'#work')}
+detail.onclose=()=>{if(stories.some(a=>'#'+a[0]===location.hash))history.replaceState(null,'',location.hash==='#TeddyTales'?($('#study').hidden?'#social':'#creative'):'#work')}
 for(const d of [light,detail]){
  d.querySelector('button').onclick=()=>d.close()
  d.onclick=e=>{if(e.target===d)d.close()}

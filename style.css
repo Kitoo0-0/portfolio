@@ -74,7 +74,7 @@ sup{font-size:11px}
 @media(min-width:520px) and (max-width:760px){#camera{width:21%;top:2%}#photo{width:16%;top:4%}#dog{width:25%;left:37.5%}h1{font-size:14vw}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #dog canvas{background:url(dog.png) center/contain no-repeat} .logo b{display:inline-block;vertical-align:middle;font-size:0;width:23px;height:23px;background:#ad473b;clip-path:polygon(40% 0,60% 0,57% 34%,82% 8%,94% 23%,65% 42%,100% 40%,100% 60%,65% 57%,94% 80%,80% 94%,57% 65%,60% 100%,40% 100%,43% 65%,19% 94%,6% 80%,35% 57%,0 60%,0 40%,35% 43%,6% 22%,20% 7%,43% 34%)}
-#work,#social{padding:65px 0}
+#work,#study{padding:65px 0}
 .workhead{margin:12px 0 0}
 #cards:not(.list){grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 #cards{margin-top:32px}
@@ -84,8 +84,8 @@ sup{font-size:11px}
 .gallery{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .gallery .shot{width:calc(50% - 6px);max-height:475px;overflow:auto}
 .gallery .shot:only-child{margin:auto;max-height:none}
-#social{background:#edf1f1;box-shadow:0 0 0 100vmax #edf1f1;clip-path:inset(0 -100vmax)}
-#social h3[id]{padding:42px 0 0;border-top:1px solid #385d752f;margin-top:48px;font-weight:500}
+#study{background:#edf1f1;box-shadow:0 0 0 100vmax #edf1f1;clip-path:inset(0 -100vmax)}
+#study h3[id]{padding:42px 0 0;border-top:1px solid #385d752f;margin-top:48px;font-weight:500}
 .jump,.brands{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
 .jump a,.brands button{font-size:15px;padding:12px 19px;border-radius:40px;border:1px solid #44647b44}
 .brands [aria-pressed=true],.jump a:hover{background:#405e73;color:white}
@@ -107,7 +107,25 @@ h4{margin:16px 0 4px;font-size:17px;color:#385d75}
 #samples small{letter-spacing:0;line-height:1.7}
 #light:has(img[src^="30"]){width:min(96vw,1600px)}
 @media(max-width:900px){#samples,#pages{grid-template-columns:repeat(2,1fr)}#matrix>div{grid-template-columns:1fr 1.5fr}#cards:not(.list){grid-template-columns:1fr}#cards:not(.list) .frame{aspect-ratio:1.55}#audit,#feed{grid-template-columns:1fr;gap:12px}#feed{margin-top:30px}}
-@media(max-width:650px){nav{gap:10px;width:94%;font-size:12px}nav a[href="#lab"]{display:none}#work,#social{padding:36px 0}.brands,.jump{gap:5px}.brands button,.jump a{font-size:12px;padding:10px 8px}#social h3[id]{font-size:23px}#samples{gap:26px 12px}#samples h3{font-size:20px}.gallery .shot,.gallery .shot:only-child{width:100%}.type .download{margin-left:10px}.type .pill{padding:12px 18px}#matrix>div{gap:8px;font-size:14px}#matrix span{grid-column:span 2}}
+@media(max-width:650px){nav{gap:10px;width:94%;font-size:12px}#work,#study{padding:36px 0}.brands,.jump{gap:5px}.brands button,.jump a{font-size:12px;padding:10px 8px}#study h3[id]{font-size:23px}#samples{gap:26px 12px}#samples h3{font-size:20px}.gallery .shot,.gallery .shot:only-child{width:100%}.type .download{margin-left:10px}.type .pill{padding:12px 18px}#matrix>div{gap:8px;font-size:14px}#matrix span{grid-column:span 2}}
 #samples .shot{aspect-ratio:auto}
 #matrix .labels{font-size:13px;color:#405e73;font-weight:bold;padding:12px 0}
 @media(max-width:650px){#matrix .labels{display:none}#matrix>div span:last-child:before{content:"KPI · "}}
+.reading main>section:not(#study){display:none}
+#study[hidden]{display:none}
+#study .back{display:inline-block;font-size:14px;color:#405e73}
+#study>.back{display:block;width:max-content;margin-bottom:34px}
+#social .spread{color:#fff3df}
+#social .print{cursor:pointer}
+#social .print img{position:static;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+#social .print:first-child{padding-left:2%;text-indent:0;text-align:center}
+#social .print:nth-child(2){right:6%}
+#social .palette b:nth-child(2){background:#ae3224}
+#social .palette b:nth-child(3){background:#254337}
+#social .tag{color:#e5bc9a;letter-spacing:.08em;font-size:13px}
+.read{display:inline-block;margin-top:32px;padding-bottom:7px;border-bottom:1px solid}
+.spread:hover .read{color:#efc597}
+#social .spread:hover .print:first-child{transform:translateY(-7px) rotate(-5deg)}
+#social .spread:hover .print:nth-child(2){transform:translateY(-3px) rotate(6deg)}
+#social .print:first-child{text-align:left;text-indent:.3em}#social h2 i{margin-left:.06em}
+#social .spread h3{font-size:clamp(23px,2.65vw,40px)}#social .tag{font-size:12px;letter-spacing:0}#social .print:first-child{text-indent:0}
