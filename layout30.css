@@ -1,0 +1,27 @@
+#insights29{margin-top:28px}
+.row29,.theme29{display:grid;grid-template-columns:21% 1fr 1.2fr;gap:3%;padding:20px 0;border-top:1px solid #385d7533;font-size:15px;line-height:1.85}
+.row29 strong,.theme29 strong,.head29,#insights29 h4,#samples h4,.open29{color:#385b70}
+.row29 div:last-child{color:#335e55}
+.head29{font-weight:bold}.head29 .row29{padding:10px 0}
+#insights29 .end29{background:#385d750c;padding:20px 24px;border-left:3px solid #587990;margin:6px 0 40px}
+#insights29 h4,#samples h4{font-size:clamp(21px,2vw,26px);margin:18px 0 8px}
+.theme29{grid-template-columns:21% 1fr}
+.theme29 p,#samples .topic29 p{margin:4px 0}
+#samples{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 4%}
+.topic29{grid-column:1/-1}
+#samples article{display:grid;grid-template-columns:38% 1fr;gap:5%;align-items:start}
+#samples h3{margin:8px 0}
+#samples article .shot{height:auto}
+.open29{display:inline-block;padding:18px 0 0}
+#pages img{height:auto;aspect-ratio:16/9;object-fit:contain}
+@media(max-width:1000px){#samples article{display:block}#samples article .shot{margin-bottom:12px}}
+@media(max-width:660px){.head29{display:none}.row29,.theme29,#samples{grid-template-columns:1fr;gap:12px}.row29 div:last-child:before{content:"TeddyTales · ";font-weight:bold}#samples article{padding-bottom:22px}#samples article img{max-height:410px}.theme29 strong,.row29 strong{font-size:18px}}
+.block30,.lines30{margin:24px 0;color:#372922;font-size:15px;line-height:1.75}
+.block30>div,.lines30>div{display:grid;grid-template-columns:16% 30% 1fr;gap:0 3%;padding:17px 0;border-bottom:1px solid #385d7536}
+.block30>div:has(> :nth-child(4)){grid-template-columns:12% 20% 1fr 1fr}
+#study .block30 strong,#study .lines30 b{color:#365a70}
+.block30 small{display:none}
+.lines30>div{grid-template-columns:28% 1fr}
+.lines30+p{font-size:13px;color:#52616a}
+.block30+h4{font-size:23px;margin:32px 0 0}
+@media(max-width:800px){#study .block30 .labels30{display:none}#study .block30 .item30,.lines30>div{grid-template-columns:1fr;gap:9px}.block30 small{display:block;letter-spacing:0;color:#8a4b37}.block30 strong{font-size:19px}}
