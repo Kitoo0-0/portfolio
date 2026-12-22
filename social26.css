@@ -1,0 +1,12 @@
+#audit .review h5{font:500 clamp(22px,2.3vw,31px)/1.4 Georgia,serif;margin:38px 0 12px}
+#audit .review a{color:#37586a;font-weight:600;display:inline-block}
+#audit .criteria{font-size:13px;color:#4e626b}
+.igposts,.igcopy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
+#study #audit .igposts .shot{aspect-ratio:4/5;margin:0 0 14px;background:#dfe8ea}
+#study #audit .igposts img{height:100%;object-fit:contain}
+#audit .igposts small{display:block;margin:7px 0;color:#536772;font:13px/1.6 Arial,sans-serif}
+#audit .igposts p{font:17px/1.48 Georgia,serif;overflow-wrap:anywhere}
+.igcopy{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 5%}
+#audit .igcopy>div{border-top:1px solid #385d752f;padding-top:16px}
+#audit .review+.review{margin-top:52px}
+@media(max-width:700px){.igcopy,.igposts{grid-template-columns:1fr}#study #audit .igposts .shot{aspect-ratio:auto;background:transparent}#study #audit .igposts img{height:auto;max-height:390px;object-fit:contain}.igposts>div{max-width:100%}}
