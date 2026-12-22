@@ -215,3 +215,11 @@ h4{margin:16px 0 4px;font-size:17px;color:#385d75}
 #cards.list .frame{grid-row:auto}
 #cards.list h3{margin:0}
 @media(prefers-reduced-motion:reduce){#cards .card:hover img{transform:none}}
+#story:has(.casepart)>h2{margin:10px 0 14px}
+#story>.role{margin-top:6px;text-wrap:pretty}
+#story .role+.casepart{margin-top:20px;padding-top:20px}
+#story .casepart h3{margin-bottom:16px}
+#story .casepart+footer{margin-top:30px}
+#social .spread article h3{margin:16px 0 12px}
+#social .spread .tag{margin:0 0 22px}
+#work>p{max-width:800px;text-wrap:pretty}
